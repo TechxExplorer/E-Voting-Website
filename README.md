@@ -35,15 +35,15 @@ This project is built with a **Portable Single-File Architecture**. Each page is
 
 ##  Interface Preview
 
-| Feature | Screen Description |
+| Feature | Visual Demonstration |
 | :--- | :--- |
-![Screenshot_4-12-2025_111137_](https://github.com/user-attachments/assets/df253ab3-7ed3-43d2-8361-66cb5bdd234e) | **Home Page** Professional landing page with "How it Works" and impact metrics. |
+| **Home Page** **Professional Landing Page:** Featuring a strategic hero section, "How it Works" guide, and society impact metrics.| ![Screenshot_4-12-2025_111137_](https://github.com/user-attachments/assets/df253ab3-7ed3-43d2-8361-66cb5bdd234e) 
 
-<img width="2800" height="5646" alt="_D__Electoral-System_public_vote html" src="https://github.com/user-attachments/assets/440859eb-4b71-493e-9bb1-ab5b08f00b59" />| **Voting Portal** Intuitive selection cards for multiple society roles. |
+| **Voting Portal** **Interactive Voting Portal:** Features intuitive candidate cards and a kinetic **ballot-box animation** for an immersive user experience.|<img width="2800" height="5646" alt="_D__Electoral-System_public_vote html" src="https://github.com/user-attachments/assets/440859eb-4b71-493e-9bb1-ab5b08f00b59" />
 
-![Screenshot_4-12-2025_111343_](https://github.com/user-attachments/assets/7a904211-823c-4473-b00a-7cacbe8a4af9) | **Live Results**  Deep-dive analytics and candidate standings. |
+| **Live Results** **Data Visualization Suite:** Real-time dashboards displaying participation trends, voter demographics, and live standings via dynamic charts.|![Screenshot_4-12-2025_111343_](https://github.com/user-attachments/assets/7a904211-823c-4473-b00a-7cacbe8a4af9) 
 
-<img width="1866" height="2146" alt="_D__Electoral-System_public_admin html" src="https://github.com/user-attachments/assets/9cf92495-1f5e-448e-b9f7-1b05c5d21165" /> | **Admin Panel**  Backend management for voters and election configurations. |
+| **Admin Panel** **Administrative Interface:** A comprehensive frontend control panel for managing voter lists, candidate profiles, and election states. |<img width="1866" height="2146" alt="_D__Electoral-System_public_admin html" src="https://github.com/user-attachments/assets/9cf92495-1f5e-448e-b9f7-1b05c5d21165" /> 
 
 
 ## 📂 Project Structure
