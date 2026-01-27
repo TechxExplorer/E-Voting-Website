@@ -37,9 +37,8 @@ This project is built with a **Portable Single-File Architecture**. Each page is
 
 | Feature | Screen Description |
 | :--- | :--- |
-![Screenshot_4-12-2025_111137_](https://github.com/user-attachments/assets/df253ab3-7ed3-43d2-8361-66cb5bdd234e)
+![Screenshot_4-12-2025_111137_](https://github.com/user-attachments/assets/df253ab3-7ed3-43d2-8361-66cb5bdd234e) | **Home Page** | Professional landing page with "How it Works" and impact metrics. |
 
-| **Home Page** | Professional landing page with "How it Works" and impact metrics. |
 ![Screenshot_4-12-2025_111332_](https://github.com/user-attachments/assets/7940241c-442a-46f5-b93c-c33c4fefc4a4)
 
 | **Voting Portal** | Intuitive selection cards for multiple society roles. |
@@ -51,7 +50,7 @@ This project is built with a **Portable Single-File Architecture**. Each page is
 | **Admin Panel** | Backend management for voters and election configurations. |
 
 ## 📂 Project Structure
-
+```text
 ├── index.html          # Landing Page & "How It Works"
 ├── dashboard.html      # User Statistic Hub
 ├── voting.html         # Interactive Ballot & Animation logic
